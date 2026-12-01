@@ -1,0 +1,10 @@
+build:
+  version: "1.0"
+cards:
+  message: "Welcome to cards microservice production APIs "
+  contactDetails:
+    name: "AKS- Product Owner"
+    email: "{cipher}f4e236ae682dcfddca2fca864a7ebdbcb507d9ccdf47e8f998625b225a86317183a74850bf1ba305cd3b772070fbc57d"
+  onCallSupport:
+    - (91) 432-2356
+    - (81) 564-8721
